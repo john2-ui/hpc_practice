@@ -1,0 +1,22 @@
+{
+  "command": [
+    "c++",
+    "-O3",
+    "-std=c++20",
+    "-pthread",
+    "-I",
+    "include",
+    "solutions/C01/study.cpp",
+    "-o",
+    "trial"
+  ],
+  "platform": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+  "version": "Apple clang version 17.0.0 (clang-1700.4.4.1)",
+  "rule": "M*K*N >= 1000000",
+  "choice": [
+    0,
+    1
+  ],
+  "tolerance": 0.0001,
+  "hypothesis": "frozen policy no more than 10% slower than fastest median in all holdouts"
+}

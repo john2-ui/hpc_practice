@@ -9,3 +9,7 @@ show grade reference:
 	@$(PYTHON) tools/lab.py $@ "$(ID)"
 score:
 	@$(PYTHON) tools/lab.py score "$(ID)" $(POINTS)
+
+.PHONY: progress
+progress:
+	@$(PYTHON) tools/progress.py

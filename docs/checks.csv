@@ -1,0 +1,150 @@
+task,name,macOS,Linux,sanitizer
+01.01,计时下限,pass,pass,ASan + UBSan
+01.02,消失的工作,pass,pass,ASan + UBSan
+01.03,冷启动与稳态,pass,pass,ASan + UBSan
+01.04,配对采样,pass,pass,ASan + UBSan
+01.05,统计误差,pass,pass,ASan + UBSan
+01.06,运行清单,pass,pass,ASan + UBSan
+01.07,分段观测,pass,n/a,ASan + UBSan
+01.08,调度干扰,n/a,pass,ASan + UBSan
+P01,MiniBenchmark · 可信的微基准工具,pass,pass,kernels only
+02.01,依赖链,pass,pass,ASan + UBSan
+02.02,独立累加器,pass,pass,ASan + UBSan
+02.03,展开极限,pass,pass,ASan + UBSan
+02.04,运算混合,pass,pass,ASan + UBSan
+02.05,分支规律,pass,pass,ASan + UBSan
+02.06,无分支替代,pass,pass,ASan + UBSan
+02.07,访存并行,pass,pass,ASan + UBSan
+02.08,指令工作集,pass,pass,ASan + UBSan
+02.09,间接调用,pass,pass,ASan + UBSan
+02.10,反例复核,pass,pass,ASan + UBSan
+02.11,异构核调度,pass,n/a,ASan + UBSan
+02.12,分支事件,n/a,pass,ASan + UBSan
+P02,CPU Explorer · 微架构探测套件,pass,pass,ASan + UBSan
+03.01,工作集扫描,pass,pass,ASan + UBSan
+03.02,步长扫描,pass,pass,ASan + UBSan
+03.03,空间局部性,pass,pass,ASan + UBSan
+03.04,冲突缺失,pass,pass,ASan + UBSan
+03.05,页工作集,pass,pass,ASan + UBSan
+03.06,预取距离,pass,pass,ASan + UBSan
+03.07,流式带宽,pass,pass,ASan + UBSan
+03.08,写入策略,pass,pass,ASan + UBSan
+03.09,分块转置,pass,pass,ASan + UBSan
+03.10,缓存拓扑,pass,n/a,ASan + UBSan
+03.11,内存占用,pass,n/a,ASan + UBSan
+03.12,大页提示,n/a,pass,ASan + UBSan
+P03,Memory Profiler · 内存画像工具,pass,pass,ASan + UBSan
+04.01,对齐与界限,pass,pass,ASan + UBSan
+04.02,Arena,pass,pass,ASan + UBSan
+04.03,空闲链表,pass,pass,ASan + UBSan
+04.04,尺寸分级,pass,pass,ASan + UBSan
+04.05,Slab,pass,pass,ASan + UBSan
+04.06,对象生命周期,pass,pass,ASan + UBSan
+04.07,轨迹回放,pass,pass,ASan + UBSan
+04.08,热冷分离,pass,pass,ASan + UBSan
+04.09,macOS 分配追踪,pass,n/a,ASan + UBSan
+04.10,Linux 映射归还,n/a,pass,ASan + UBSan
+P04,MiniMalloc · 可回放的分配器,pass,pass,ASan + UBSan
+05.01,优化流水线,pass,pass,ASan + UBSan
+05.02,别名与依赖,pass,pass,ASan + UBSan
+05.03,内联与链接,pass,pass,ASan + UBSan
+05.04,向量化诊断,pass,pass,ASan + UBSan
+05.05,叶函数,pass,pass,ASan + UBSan
+05.06,非叶函数,pass,pass,ASan + UBSan
+05.07,字节复制,pass,pass,ASan + UBSan
+05.08,重叠移动,pass,pass,ASan + UBSan
+05.09,字节查找,pass,pass,ASan + UBSan
+05.10,编译器差异,pass,pass,ASan + UBSan
+05.11,Mach-O 接口,pass,n/a,ASan + UBSan
+05.12,ELF 接口,n/a,pass,ASan + UBSan
+P05,MiniLibC · 内存与字节内核,pass,pass,ASan + UBSan
+06.01,通道与装载,pass,pass,ASan + UBSan
+06.02,饱和与窄化,pass,pass,ASan + UBSan
+06.03,洗牌网络,pass,pass,ASan + UBSan
+06.04,水平归约,pass,pass,ASan + UBSan
+06.05,融合乘加,pass,pass,ASan + UBSan
+06.06,向量掩码,pass,pass,ASan + UBSan
+06.07,倒数近似,pass,pass,ASan + UBSan
+06.08,多项式求值,pass,pass,ASan + UBSan
+06.09,指数函数,pass,pass,ASan + UBSan
+06.10,稳定归一化,pass,pass,ASan + UBSan
+06.11,系统数学库对照,pass,n/a,ASan + UBSan
+06.12,Linux 特性探测,n/a,pass,ASan + UBSan
+P06,Vector Math Library · 带误差契约的向量库,pass,pass,ASan + UBSan
+07.01,并行分区,pass,pass,ASan + UBSan
+07.02,伪共享,pass,pass,ASan + UBSan
+07.03,并行归约,pass,pass,ASan + UBSan
+07.04,常驻工作线程,pass,pass,ASan + UBSan
+07.05,粒度选择,pass,pass,ASan + UBSan
+07.06,工作窃取,pass,pass,ASan + UBSan
+07.07,依赖图,pass,pass,ASan + UBSan
+07.08,QoS 与负载,pass,n/a,ASan + UBSan
+07.09,CPU 亲和性,n/a,pass,ASan + UBSan
+07.10,调度时间线,n/a,pass,ASan + UBSan
+P07,Parallel Runtime · 并行任务运行时,pass,pass,ASan + UBSan
+08.01,批量布局,pass,pass,ASan + UBSan
+08.02,选择向量,pass,pass,ASan + UBSan
+08.03,字典压缩,pass,pass,ASan + UBSan
+08.04,基数分区,pass,pass,ASan + UBSan
+08.05,基数排序,pass,pass,ASan + UBSan
+08.06,哈希聚合,pass,pass,ASan + UBSan
+08.07,分区连接,pass,pass,ASan + UBSan
+08.08,算子融合,pass,pass,ASan + UBSan
+08.09,macOS 采样归因,pass,n/a,ASan + UBSan
+08.10,Linux 映射扫描,n/a,pass,ASan + UBSan
+P08,Columnar Query Engine · 列式查询引擎,pass,pass,ASan + UBSan
+09.01,误差尺度,pass,pass,ASan + UBSan
+09.02,BLAS 向量层,pass,pass,ASan + UBSan
+09.03,矩阵向量乘,pass,pass,ASan + UBSan
+09.04,GEMM 契约,pass,pass,ASan + UBSan
+09.05,循环顺序,pass,pass,ASan + UBSan
+09.06,多级分块,pass,pass,ASan + UBSan
+09.07,矩阵打包,pass,pass,not instrumented
+09.08,寄存器分块,pass,pass,ASan + UBSan
+09.09,NEON 微内核,pass,pass,ASan + UBSan
+09.10,汇编调度,pass,pass,ASan + UBSan
+09.11,并行划分,pass,pass,ASan + UBSan
+09.12,形状分派,pass,pass,ASan + UBSan
+09.13,Accelerate 对照,pass,n/a,ASan + UBSan
+09.14,Linux 页行为,n/a,pass,ASan + UBSan
+P09,MiniBLAS · 从微内核到矩阵库,pass,pass,ASan + UBSan
+10.01,离散算子,pass,pass,ASan + UBSan
+10.02,稀疏构建,pass,pass,ASan + UBSan
+10.03,格式转换,pass,pass,ASan + UBSan
+10.04,SpMV,pass,pass,ASan + UBSan
+10.05,分块稀疏,pass,pass,ASan + UBSan
+10.06,行负载均衡,pass,pass,ASan + UBSan
+10.07,无矩阵计算,pass,pass,ASan + UBSan
+10.08,Jacobi 迭代,pass,pass,ASan + UBSan
+10.09,共轭梯度,pass,pass,ASan + UBSan
+10.10,预条件,pass,pass,ASan + UBSan
+10.11,向量库替换,pass,n/a,ASan + UBSan
+10.12,Linux 线程放置,n/a,pass,ASan + UBSan
+P10,Sparse Solver · 可验证的泊松求解器,pass,pass,ASan + UBSan
+11.01,频域参考,pass,pass,ASan + UBSan
+11.02,蝶形网络,pass,pass,ASan + UBSan
+11.03,变换计划,pass,pass,ASan + UBSan
+11.04,频域卷积,pass,pass,ASan + UBSan
+11.05,流式卷积,n/a,pass,ASan + UBSan
+11.06,张量视图,pass,pass,ASan + UBSan
+11.07,直接卷积,pass,pass,ASan + UBSan
+11.08,展开卷积,pass,pass,ASan + UBSan
+11.09,内核融合,pass,pass,ASan + UBSan
+11.10,稳定注意力,pass,pass,ASan + UBSan
+11.11,INT8 量化,pass,pass,ASan + UBSan
+11.12,图执行,pass,pass,ASan + UBSan
+11.13,vDSP 变换,pass,n/a,ASan + UBSan
+11.14,Linux 运行剖析,n/a,pass,ASan + UBSan
+P11,CPU Inference Engine · 小型时序推理引擎,pass,pass,ASan + UBSan
+12.01,进程分区,pass,pass,ASan + UBSan
+12.02,往返通信,n/a,pass,ASan + UBSan
+12.03,集合通信,pass,pass,ASan + UBSan
+12.04,行分布 GEMM,pass,pass,ASan + UBSan
+12.05,异步流水,pass,pass,ASan + UBSan
+12.06,扩展性,pass,pass,ASan + UBSan
+12.07,Roofline,pass,pass,ASan + UBSan
+12.08,自动调优,pass,pass,ASan + UBSan
+12.09,macOS 多进程预算,pass,n/a,ASan + UBSan
+12.10,系统库后端,pass,n/a,ASan + UBSan
+P12,Distributed Compute Engine · 可调优的多进程计算引擎,pass,pass,ASan + UBSan
+C01,毕业研究,pass,pass,ASan + UBSan

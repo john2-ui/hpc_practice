@@ -1,0 +1,10 @@
+frozen choices [0, 1]
+802 (11, 61, 127) [8750, 29959, 12375, 33042] chosen 0 ratio 1.0 paired_ns 0
+802 (63, 65, 95) [36792, 46500, 44083, 48000] chosen 0 ratio 1.0 paired_ns 0
+802 (127, 128, 129) [170459, 120250, 215250, 145500] chosen 1 ratio 1.0 paired_ns -51334
+802 (193, 191, 125) [366833, 222625, 540000, 310583] chosen 1 ratio 1.0 paired_ns -144791
+803 (11, 61, 127) [7583, 32458, 12333, 36458] chosen 0 ratio 1.0 paired_ns 0
+803 (63, 65, 95) [35208, 47583, 43750, 52875] chosen 0 ratio 1.0 paired_ns 0
+803 (127, 128, 129) [167875, 115667, 212750, 141208] chosen 1 ratio 1.0 paired_ns -52624
+803 (193, 191, 125) [362833, 220167, 526791, 304375] chosen 1 ratio 1.0 paired_ns -144042
+within 10% on all held-out cases: True

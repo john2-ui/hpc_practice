@@ -1,5 +1,6 @@
 """Course navigation, isolated builds and local assessment."""
 import argparse
+import extended
 import datetime
 import json
 import os
@@ -54,6 +55,8 @@ def prepare(mode):
 
 def evaluate(key, directory):
     mode = directory.name
+    if (root/"tests/cases"/(key+".cpp")).exists():
+        return extended.execute(key,mode)
     target = {"P01":"kernels","04.03":"pool"}.get(key, "lab"+key[-2:])
     out = Path("reports")/mode/key/stamp()
     out.mkdir(parents=True)
@@ -110,7 +113,7 @@ def main():
         return
     if action=="doctor":
         print(platform.platform(), platform.machine(), "Python",platform.python_version())
-        for exe in ("c++","cmake","make","ninja","perf"):
+        for exe in ("c++","cmake","make","ninja","perf","mpicxx","mpiexec"):
             print(exe, shutil.which(exe) or "未发现")
         if host=="macOS":
             probe = subprocess.run(["xcrun","--find","xctrace"], capture_output=True,text=True)
@@ -129,6 +132,8 @@ def main():
         mode = "reference" if action=="verify" else "sanitized"
         directory = prepare(mode)
         keys = [k for k,x in catalog.items() if x["ready"] and supported(x)]
+        new_keys = [k for k in keys if (root/"tests/cases"/(k+".cpp")).exists()]
+        keys = [k for k in keys if k not in new_keys]
         if mode=="sanitized":
             # Guard memory correctness separately from the performance decision.
             shell(["cmake","--build",directory,"--parallel","4"])
@@ -139,11 +144,15 @@ def main():
             results=[evaluate(k,directory) for k in keys]
             if not all(results):
                 raise SystemExit(1)
+        if not extended.batch(new_keys,mode):
+            raise SystemExit(1)
         return
     usable(key)
     if action=="score":
         return score(key,opt.points)
-    if not evaluate(key,prepare("student" if action=="grade" else "reference")):
+    mode = "student" if action=="grade" else "reference"
+    directory = root/"build"/mode if (root/"tests/cases"/(key+".cpp")).exists() else prepare(mode)
+    if not evaluate(key,directory):
         raise SystemExit(1)
 
 

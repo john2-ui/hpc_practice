@@ -1,0 +1,9 @@
+build*/
+reports/
+__pycache__/
+.DS_Store
+*.dSYM/
+*.pyc
+/labs/09.07/pack
+/solutions/09.07/pack
+/solutions/09.07/bench
